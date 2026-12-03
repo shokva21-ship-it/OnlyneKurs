@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Learnify - Online Education</title>
+        <link rel="icon" type="img/png" href="image_1714e54f.jpg">
+        <link rel="stylesheet" href="style.css">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+    <body>
+        <div class="login" id="login">
+            <div class="box">
+                <span
+                    onclick="document.querySelector('.login').style.display='none'">×</span>
+                <h2>Welcome Back!</h2>
+                <input type="email" placeholder="Enter your email">
+                <input type="password" placeholder="Enter your password">
+                <button id="aa">Sign In</button>
+            </div>
+        </div>
+        <header class="top" id="start">
+            <a href="#start" class="brand"><i
+                    class="fa-solid fa-graduation-cap"></i> Learnify</a>
+
+            <nav class="links">
+                <a href="#start">Home</a>
+                <a href="#catalog">Courses</a>
+                <a href="#mentors">Instructors</a>
+                <a href="#study">Progress</a>
+                <a href="#story">About</a>
+                <a href="#reach">Contact</a>
+            </nav>
+
+            <div class="tools">
+                <input type="search" placeholder="Search courses...">
+                <i class="fa-regular fa-bell"></i>
+                <button class="button" id="sing-in">Sign In</Button>
+            </div>
+        </header>
+
+        <section class="banner">
+            <div class="intro">
+                <span class="label"><i class="fa-solid fa-star"></i> Learn ·
+                    Practice · Grow</span>
+                <h1>Learn Without <span>Limits</span></h1>
+                <p>Discover world-class courses, learn from expert instructors,
+                    and develop new skills to build a brighter future.</p>
+
+                <div class="buttons">
+                    <a href="#catalog" class="button"><i
+                            class="fa-solid fa-play"></i> Start Learning</a>
+                    <a href="#catalog" class="outline">Explore Courses <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="happy">
+                    <img src="https://i.pravatar.cc/80?img=12" alt="Student">
+                    <img src="https://i.pravatar.cc/80?img=32" alt="Student">
+                    <img src="https://i.pravatar.cc/80?img=45" alt="Student">
+                    <img src="https://i.pravatar.cc/80?img=15" alt="Student">
+                    <b>2M+ Happy Students</b>
+                </div>
+            </div>
+
+            <div class="visual">
+                <img
+                    src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&auto=format&fit=crop"
+                    alt="Students learning">
+                <div class="bubble one"><i
+                        class="fa-solid fa-book-open"></i></div>
+                <div class="bubble two"><i
+                        class="fa-solid fa-chart-line"></i></div>
+            </div>
+        </section>
+
+        <section class="numbers">
+            <div><i class="fa-solid fa-book-open"></i><h2>500+</h2><p>Online
+                    Courses</p></div>
+            <div><i class="fa-solid fa-users"></i><h2>1M+</h2><p>Happy
+                    Students</p></div>
+            <div><i class="fa-solid fa-trophy"></i><h2>200+</h2><p>Expert
+                    Teachers</p></div>
+            <div><i class="fa-solid fa-award"></i><h2>95%</h2><p>Success
+                    Rate</p></div>
+        </section>
+
+        <section class="catalog" id="catalog">
+            <div class="heading">
+                <div>
+                    <span class="label">Explore Learning</span>
+                    <h2>Popular Courses</h2>
+                    <p>Choose your favorite course and improve your skills.</p>
+                </div>
+                <a href="#catalog" class="button">View All Courses <i
+                        class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="products">
+                <article class="item">
+                    <div class="photo"><img
+                            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700&auto=format&fit=crop"
+                            alt="Web development"></div>
+                    <span class="category">Programming</span>
+                    <div class="info">
+                        <h3>Web Development with HTML & CSS</h3>
+                        <p class="rating">★★★★★ <small>4.9 (120k
+                                reviews)</small></p>
+                        <div class="meta"><span><i
+                                    class="fa-solid fa-users"></i> 250k
+                                students</span><b>$49</b></div>
+                    </div>
+                </article>
+
+                <article class="item">
+                    <div class="photo"><img
+                            src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=700&auto=format&fit=crop"
+                            alt="Python programming"></div>
+                    <span class="category">Programming</span>
+                    <div class="info">
+                        <h3>Python Programming for Beginners</h3>
+                        <p class="rating">★★★★★ <small>4.8 (95k
+                                reviews)</small></p>
+                        <div class="meta"><span><i
+                                    class="fa-solid fa-users"></i> 200k
+                                students</span><b>$49</b></div>
+                    </div>
+                </article>
+
+                <article class="item">
+                    <div class="photo"><img
+                            src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=700&auto=format&fit=crop"
+                            alt="Graphic design"></div>
+                    <span class="category">Design</span>
+                    <div class="info">
+                        <h3>Professional Graphic Design</h3>
+                        <p class="rating">★★★★★ <small>4.7 (80k
+                                reviews)</small></p>
+                        <div class="meta"><span><i
+                                    class="fa-solid fa-users"></i> 180k
+                                students</span><b>$39</b></div>
+                    </div>
+                </article>
+
+                <article class="item">
+                    <div class="photo"><img
+                            src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&auto=format&fit=crop"
+                            alt="Data science"></div>
+                    <span class="category">Data Science</span>
+                    <div class="info">
+                        <h3>Data Science and Analytics</h3>
+                        <p class="rating">★★★★★ <small>4.7 (70k
+                                reviews)</small></p>
+                        <div class="meta"><span><i
+                                    class="fa-solid fa-users"></i> 160k
+                                students</span><b>$39</b></div>
+                    </div>
+                </article>
+
+                <article class="item">
+                    <div class="photo"><img
+                            src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=700&auto=format&fit=crop"
+                            alt="English language"></div>
+                    <span class="category">Languages</span>
+                    <div class="info">
+                        <h3>English Language Masterclass</h3>
+                        <p class="rating">★★★★★ <small>4.9 (65k
+                                reviews)</small></p>
+                        <div class="meta"><span><i
+                                    class="fa-solid fa-users"></i> 120k
+                                students</span><b>$29</b></div>
+                    </div>
+                </article>
+
+                <article class="item">
+                    <div class="photo"><img
+                            src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=700&auto=format&fit=crop"
+                            alt="Business marketing"></div>
+                    <span class="category">Business</span>
+                    <div class="info">
+                        <h3>Digital Marketing Masterclass</h3>
+                        <p class="rating">★★★★★ <small>4.8 (60k
+                                reviews)</small></p>
+                        <div class="meta"><span><i
+                                    class="fa-solid fa-users"></i> 140k
+                                students</span><b>$49</b></div>
+                    </div>
+                </article>
+
+                <article class="item">
+                    <div class="photo"><img
+                            src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700&auto=format&fit=crop"
+                            alt="Healthy food"></div>
+                    <span class="category">Lifestyle</span>
+                    <div class="info">
+                        <h3>Healthy Lifestyle and Nutrition</h3>
+                        <p class="rating">★★★★★ <small>4.8 (50k
+                                reviews)</small></p>
+                        <div class="meta"><span><i
+                                    class="fa-solid fa-users"></i> 100k
+                                students</span><b>$29</b></div>
+                    </div>
+                </article>
+
+                <article class="item">
+                    <div class="photo"><img
+                            src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=700&auto=format&fit=crop"
+                            alt="Guitar music"></div>
+                    <span class="category">Music</span>
+                    <div class="info">
+                        <h3>Guitar Lessons for Beginners</h3>
+                        <p class="rating">★★★★★ <small>4.9 (45k
+                                reviews)</small></p>
+                        <div class="meta"><span><i
+                                    class="fa-solid fa-users"></i> 90k
+                                students</span><b>$29</b></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="people" id="mentors">
+            <div class="heading">
+                <div>
+                    <span class="label">Our Team</span>
+                    <h2>Meet Our Instructors</h2>
+                    <p>Learn from experienced professionals and industry
+                        experts.</p>
+                </div>
+                <a href="#mentors" class="button">View All</a>
+            </div>
+
+            <div class="mentors">
+                <article class="mentor"><img
+                        src="https://i.pravatar.cc/300?img=11"
+                        alt="John Carter"><h3>John Carter</h3><p>Web
+                        Developer</p></article>
+                <article class="mentor"><img
+                        src="https://i.pravatar.cc/300?img=47"
+                        alt="Sarah Johnson"><h3>Sarah Johnson</h3><p>UI/UX
+                        Designer</p></article>
+                <article class="mentor"><img
+                        src="https://i.pravatar.cc/300?img=13"
+                        alt="Michael Brown"><h3>Michael Brown</h3><p>Data
+                        Scientist</p></article>
+                <article class="mentor"><img
+                        src="https://i.pravatar.cc/300?img=44"
+                        alt="Emily Davis"><h3>Emily Davis</h3><p>English
+                        Teacher</p></article>
+                <article class="mentor"><img
+                        src="https://i.pravatar.cc/300?img=60"
+                        alt="David Wilson"><h3>David Wilson</h3><p>Business
+                        Expert</p></article>
+                <article class="mentor"><img
+                        src="https://i.pravatar.cc/300?img=49"
+                        alt="Sophia Miller"><h3>Sophia Miller</h3><p>Marketing
+                        Expert</p></article>
+            </div>
+        </section>
+
+        <section class="journey" id="study">
+            <div class="heading">
+                <div>
+                    <span class="label">Student Dashboard</span>
+                    <h2>Your Learning Progress</h2>
+                    <p>Keep track of your achievements and learning goals.</p>
+                </div>
+            </div>
+
+            <div class="dashboard">
+                <div class="score">
+                    <div class="round"><span>78%</span></div>
+                    <h3>Overall Progress</h3>
+                    <p>You're doing great!</p>
+                </div>
+
+                <div class="tasks">
+                    <div><h4>Completed Courses <span>12 / 15</span></h4><div
+                            class="track"><i style="width:80%"></i></div></div>
+                    <div><h4>Courses In Progress <span>3 / 15</span></h4><div
+                            class="track"><i style="width:35%"></i></div></div>
+                    <div><h4>Earned Certificates <span>5</span></h4><div
+                            class="track"><i style="width:55%"></i></div></div>
+                    <div><h4>Weekly Learning Goal <span>8 / 10
+                                Hours</span></h4><div class="track"><i
+                                style="width:80%"></i></div></div>
+                </div>
+
+                <div class="achievement">
+                    <i class="fa-solid fa-trophy"></i>
+                    <h2>Keep Learning!</h2>
+                    <p>Every lesson takes you closer to your dream career.</p>
+                    <a href="#catalog" class="button">Continue Learning</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="stories">
+            <div class="heading">
+                <div>
+                    <span class="label">Testimonials</span>
+                    <h2>What Our Students Say</h2>
+                    <p>Real stories from our learning community.</p>
+                </div>
+            </div>
+
+            <div class="comments">
+                <article class="comment">
+                    <img src="https://i.pravatar.cc/100?img=47" alt="Emily">
+                    <p>"Learnify helped me learn web development from scratch. The lessons are easy to understand."</p>
+                    <span>★★★★★</span>
+                    <h4>Emily Davis</h4>
+                    <small>Web Development Student</small>
+                </article>
+                <article class="comment">
+                    <img src="https://i.pravatar.cc/100?img=12" alt="James">
+                    <p>"Amazing instructors and excellent courses. I improved my professional skills."</p>
+                    <span>★★★★★</span>
+                    <h4>James Wilson</h4>
+                    <small>Programming Student</small>
+                </article>
+                <article class="comment">
+                    <img src="https://i.pravatar.cc/100?img=49" alt="Olivia">
+                    <p>"I love the flexible schedule. I can study anytime and learn at my own pace."</p>
+                    <span>★★★★★</span>
+                    <h4>Olivia Brown</h4>
+                    <small>Design Student</small>
+                </article>
+            </div>
+        </section>
+
+        <section class="about" id="story">
+            <div class="aboutpic">
+                <img
+                    src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1000&auto=format&fit=crop"
+                    alt="Students in classroom">
+            </div>
+
+            <div class="abouttext">
+                <span class="label">About Learnify</span>
+                <h2>Education For Everyone, Everywhere</h2>
+                <p>Learnify is an online education platform designed to make
+                    high-quality learning accessible to everyone.</p>
+                <p>We connect students with expert instructors and provide
+                    practical courses that help learners develop useful skills
+                    and reach their goals.</p>
+
+                <div class="benefits">
+                    <div><i class="fa-solid fa-circle-check"></i> Flexible
+                        Learning Schedule</div>
+                    <div><i class="fa-solid fa-circle-check"></i> Professional
+                        Instructors</div>
+                    <div><i class="fa-solid fa-circle-check"></i> Certificates
+                        of Completion</div>
+                    <div><i class="fa-solid fa-circle-check"></i> Lifetime
+                        Course Access</div>
+                </div>
+
+                <a href="#catalog" class="button">Explore Courses</a>
+            </div>
+        </section>
+
+        <section class="contact" id="reach">
+            <div class="contacttitle">
+                <span class="label">Contact Us</span>
+                <h2>Let's Start a Conversation</h2>
+                <p>Have a question or need help? Our team is ready to assist
+                    you.</p>
+            </div>
+
+            <div class="contactbox">
+                <div class="details">
+                    <h3>Get In Touch</h3>
+                    <p>Feel free to contact us anytime.</p>
+                    <div><i
+                            class="fa-solid fa-location-dot"></i><span><b>Address</b><br>Tashkent,
+                            Uzbekistan</span></div>
+                    <div><i
+                            class="fa-solid fa-envelope"></i><span><b>Email</b><br>support@learnify.com</span></div>
+                    <div><i
+                            class="fa-solid fa-phone"></i><span><b>Phone</b><br>+998
+                            90 123 45 67</span></div>
+                    <div><i class="fa-solid fa-clock"></i><span><b>Working
+                                Hours</b><br>Monday - Saturday, 9 AM - 6
+                            PM</span></div>
+                </div>
+
+                <form class="message">
+                    <h3>Send Us a Message</h3>
+                    <input type="text" placeholder="Your Full Name" required>
+                    <input type="email" placeholder="Your Email Address"
+                        required>
+                    <input type="text" placeholder="Subject">
+                    <textarea rows="6" placeholder="Write your message..."
+                        required></textarea>
+                    <button class="button" type="submit">Send Message <i
+                            class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+
+        <section class="subscribe">
+            <div>
+                <span class="label">Newsletter</span>
+                <h2>Stay Updated With Learnify</h2>
+                <p>Get the latest courses, learning tips and special
+                    updates.</p>
+            </div>
+            <form>
+                <input type="email" placeholder="Enter your email address"
+                    required>
+                <button class="button" type="submit">Subscribe</button>
+            </form>
+        </section>
+
+        <footer class="bottom">
+            <div class="footgrid">
+                <div>
+                    <a href="#start" class="brand"><i
+                            class="fa-solid fa-graduation-cap"></i> Learnify</a>
+                    <p>Learn. Grow. Achieve.</p>
+                    <p>Your future starts with knowledge.</p>
+                    <div class="social">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Quick Links</h3>
+                    <a href="#start">Home</a>
+                    <a href="#catalog">Courses</a>
+                    <a href="#mentors">Instructors</a>
+                    <a href="#study">Progress</a>
+                </div>
+
+                <div>
+                    <h3>Company</h3>
+                    <a href="#story">About Us</a>
+                    <a href="#reach">Contact</a>
+                    <a href="#story">Privacy Policy</a>
+                    <a href="#story">Terms of Service</a>
+                </div>
+
+                <div>
+                    <h3>Contact Information</h3>
+                    <p>support@learnify.com</p>
+                    <p>+998 90 123 45 67</p>
+                    <p>Tashkent, Uzbekistan</p>
+                </div>
+            </div>
+
+            <div class="copyright">© 2026 Learnify. All Rights Reserved.</div>
+        </footer>
+        <script src="main.js"></script>
+    </body>
+</html>
